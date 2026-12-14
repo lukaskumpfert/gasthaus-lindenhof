@@ -3,12 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kontakt – Gasthaus Lindenhof</title>
+<meta name="robots" content="noindex">
+<title>Kontakt & Reservierung – Gasthaus Lindenhof</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <div class="demo-banner">Demo-Website: Das Gasthaus Lindenhof, seine Daten und Preise sind frei erfunden.</div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -16,6 +19,7 @@
       <nav class="main-nav">
         <a href="index.html">Start</a>
         <a href="speisekarte.html">Speisekarte</a>
+        <a href="feiern.html">Feiern</a>
         <a href="ueber-uns.html">Über uns</a>
         <a href="kontakt.html" class="active">Kontakt</a>
       </nav>
@@ -28,36 +32,59 @@
       <div class="container hours-inner">
 
         <div>
-          <h1>Kontakt & Reservierung</h1>
+          <h1>Kontakt &amp; Reservierung</h1>
           <p>
-            Rufen Sie uns an oder schreiben Sie uns kurz, für wie viele
-            Personen und an welchem Tag Sie reservieren möchten.
+            Am schnellsten geht es telefonisch. Für Tische am selben Tag
+            rufen Sie bitte immer an.
           </p>
+          <a href="tel:+492421123456" class="button">02421 123456 anrufen</a>
 
+          <dl class="hours-list" style="margin-top: 32px;">
+            <div><dt>Adresse</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Lindenstra%C3%9Fe+12+52349+D%C3%BCren" target="_blank" rel="noopener">Lindenstraße 12, 52349 Düren</a></dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+492421123456">02421 123456</a></dd></div>
+            <div><dt>E-Mail</dt><dd><a href="mailto:info@gasthaus-lindenhof.de">info@gasthaus-lindenhof.de</a></dd></div>
+          </dl>
+
+          <h2 style="margin-top: 40px;">Öffnungszeiten</h2>
           <dl class="hours-list">
-            <div><dt>Adresse</dt><dd>Lindenstraße 12, 52349 Düren</dd></div>
-            <div><dt>Telefon</dt><dd>02421 123456</dd></div>
-            <div><dt>E-Mail</dt><dd>info@gasthaus-lindenhof.de</dd></div>
+            <div><dt>Montag</dt><dd>Ruhetag</dd></div>
+            <div><dt>Di – Fr</dt><dd>11:30 – 14:30, 17:30 – 22:00</dd></div>
+            <div><dt>Sa – So</dt><dd>11:30 – 22:00</dd></div>
           </dl>
         </div>
 
         <div>
-          <h2>Tisch reservieren</h2>
-          <form action="mailto:info@gasthaus-lindenhof.de" method="post" enctype="text/plain" class="contact-form">
+          <h2>Reservierungsanfrage</h2>
+          <!-- Demo: Das Formular sendet nichts.
+               Für eine echte Seite z. B. Formspree anbinden:
+               <form action="https://formspree.io/f/DEINE-ID" method="POST"> -->
+          <form id="reservierung" class="contact-form">
 
             <label for="name">Name</label>
-            <input type="text" id="name" name="Name" required>
+            <input type="text" id="name" name="Name" autocomplete="name" required>
+
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="Telefon" autocomplete="tel" required>
 
             <label for="personen">Anzahl Personen</label>
-            <input type="number" id="personen" name="Personen" min="1" required>
+            <input type="number" id="personen" name="Personen" min="1" max="60" required>
 
             <label for="datum">Datum</label>
             <input type="date" id="datum" name="Datum" required>
 
+            <label for="uhrzeit">Uhrzeit</label>
+            <input type="time" id="uhrzeit" name="Uhrzeit" required>
+
             <label for="nachricht">Nachricht (optional)</label>
             <textarea id="nachricht" name="Nachricht" rows="4"></textarea>
 
+            <p style="font-size: 0.85rem; margin-top: 14px;">
+              Wir nutzen Ihre Angaben nur für Ihre Reservierung. Mehr in der
+              <a href="datenschutz.html">Datenschutzerklärung</a>.
+            </p>
+
             <button type="submit" class="button">Anfrage senden</button>
+            <p id="status" class="form-status" role="status"></p>
 
           </form>
         </div>
@@ -69,9 +96,25 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren</p>
+      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren · <a href="tel:+492421123456" style="color:inherit">02421 123456</a></p>
+      <p class="footer-links"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></p>
     </div>
   </footer>
 
+  <!-- Feste Leiste unten, nur auf dem Handy sichtbar -->
+  <div class="call-bar">
+    <a class="call" href="tel:+492421123456">Jetzt anrufen &amp; reservieren</a>
+    <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Lindenstra%C3%9Fe+12+52349+D%C3%BCren" target="_blank" rel="noopener">Route</a>
+  </div>
+
+  <script>
+    // Demo: prüft die Eingaben, sendet aber nichts
+    document.getElementById("reservierung").addEventListener("submit", function (e) {
+      e.preventDefault();
+      this.reset();
+      document.getElementById("status").textContent =
+        "Demo: Ihre Anfrage wurde geprüft, aber nicht gesendet. Auf der echten Seite bekäme das Gasthaus jetzt eine E-Mail.";
+    });
+  </script>
 </body>
 </html>

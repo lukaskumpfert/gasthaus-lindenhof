@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
 <title>Speisekarte – Gasthaus Lindenhof</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -10,12 +11,15 @@
 </head>
 <body>
 
+  <div class="demo-banner">Demo-Website: Das Gasthaus Lindenhof, seine Daten und Preise sind frei erfunden.</div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">Lindenhof</a>
       <nav class="main-nav">
         <a href="index.html">Start</a>
         <a href="speisekarte.html" class="active">Speisekarte</a>
+        <a href="feiern.html">Feiern</a>
         <a href="ueber-uns.html">Über uns</a>
         <a href="kontakt.html">Kontakt</a>
       </nav>
@@ -23,6 +27,7 @@
   </header>
 
   <main>
+
 
     <section class="section">
       <div class="container" style="max-width: 720px;">
@@ -96,16 +101,29 @@
           </article>
         </div>
 
+        <div class="note">
+          Allergene und Zusatzstoffe nennen wir Ihnen gern auf Nachfrage.
+          Vegetarische Gerichte bereiten wir auf Wunsch auch ohne Speck zu.
+        </div>
+
+        <a href="tel:+492421123456" class="button">Tisch reservieren: 02421 123456</a>
+
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren</p>
+      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren · <a href="tel:+492421123456" style="color:inherit">02421 123456</a></p>
+      <p class="footer-links"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></p>
     </div>
   </footer>
+
+  <!-- Feste Leiste unten, nur auf dem Handy sichtbar -->
+  <div class="call-bar">
+    <a class="call" href="tel:+492421123456">Jetzt anrufen &amp; reservieren</a>
+    <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Lindenstra%C3%9Fe+12+52349+D%C3%BCren" target="_blank" rel="noopener">Route</a>
+  </div>
 
 </body>
 </html>

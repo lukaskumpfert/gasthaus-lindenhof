@@ -1,0 +1,11 @@
+Lege in diesen Ordner Fotos mit genau diesen Dateinamen ab (JPG, quer, ca. 1600 px breit):
+
+hero.jpg          - großes Startbild, z. B. gemütliche Gaststube oder gedeckter Tisch (dunkle Bilder wirken am besten)
+sauerbraten.jpg   - Sauerbraten / Braten mit Klößen
+rouladen.jpg      - Rinderrouladen mit Rotkohl
+reibekuchen.jpg   - Reibekuchen / Kartoffelpuffer mit Apfelmus
+feiern.jpg        - festlich gedeckte lange Tafel / Saal
+gaststube.jpg     - Innenraum eines rustikalen Gasthauses
+
+Kostenlose Fotos: pexels.com oder unsplash.com (Suchbegriffe z. B. "german restaurant interior", "roast beef dumplings", "potato pancakes").
+Solange ein Bild fehlt, zeigt die Seite an der Stelle eine beige Fläche mit dem Bildnamen.

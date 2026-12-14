@@ -3,12 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gasthaus Lindenhof – Gutbürgerliche Küche</title>
+<meta name="robots" content="noindex">
+<title>Gasthaus Lindenhof – Gutbürgerliche Küche in Düren</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
+  <div class="demo-banner">Demo-Website: Das Gasthaus Lindenhof, seine Daten und Preise sind frei erfunden.</div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -16,6 +19,7 @@
       <nav class="main-nav">
         <a href="index.html" class="active">Start</a>
         <a href="speisekarte.html">Speisekarte</a>
+        <a href="feiern.html">Feiern</a>
         <a href="ueber-uns.html">Über uns</a>
         <a href="kontakt.html">Kontakt</a>
       </nav>
@@ -24,43 +28,88 @@
 
   <main>
 
-    <section class="hero">
-      <div class="container hero-inner">
-        <p class="hero-eyebrow">Gasthaus Lindenhof, Düren</p>
-        <h1>Deftig, ehrlich,<br>hausgemacht.</h1>
-        <p class="hero-text">
-          Seit drei Generationen kochen wir das, was unsere Großeltern
-          schon auf den Tisch gestellt haben. Kein Schnickschnack,
-          dafür satt und zufrieden.
-        </p>
-        <a href="speisekarte.html" class="button">Speisekarte ansehen</a>
+    <section class="hero-photo">
+      <img src="img/hero.jpg" alt="" onerror="this.remove()">
+      <div class="container">
+        <div class="hero-inner">
+          <p class="hero-eyebrow">Gasthaus Lindenhof, Düren</p>
+          <h1>Deftig, ehrlich,<br>hausgemacht.</h1>
+          <p class="hero-text">
+            Seit drei Generationen kochen wir das, was unsere Großeltern
+            schon auf den Tisch gestellt haben. Kein Schnickschnack,
+            dafür satt und zufrieden.
+          </p>
+          <a href="tel:+492421123456" class="button">Tisch reservieren: 02421 123456</a>
+          <a href="speisekarte.html" class="button button-light">Speisekarte ansehen</a>
+        </div>
       </div>
     </section>
 
     <section class="section highlights">
       <div class="container">
         <h2>Unsere Klassiker</h2>
-        <div class="dish-list">
+        <div class="dish-cards">
 
-          <article class="dish">
+          <article class="dish-card">
+            <figure class="photo">Rheinischer Sauerbraten<img src="img/sauerbraten.jpg" alt="Rheinischer Sauerbraten" onerror="this.remove()"></figure>
             <h3>Rheinischer Sauerbraten</h3>
             <p>Drei Tage mariniert, mit Rosinensauce und Kartoffelklößen.</p>
             <span class="price">16,50 €</span>
           </article>
 
-          <article class="dish">
+          <article class="dish-card">
+            <figure class="photo">Hausgemachte Rouladen<img src="img/rouladen.jpg" alt="Hausgemachte Rouladen" onerror="this.remove()"></figure>
             <h3>Hausgemachte Rouladen</h3>
             <p>Mit Speck, Zwiebeln und Gurke gefüllt, dazu Rotkohl.</p>
             <span class="price">15,00 €</span>
           </article>
 
-          <article class="dish">
+          <article class="dish-card">
+            <figure class="photo">Reibekuchen mit Apfelmus<img src="img/reibekuchen.jpg" alt="Reibekuchen mit Apfelmus" onerror="this.remove()"></figure>
             <h3>Reibekuchen mit Apfelmus</h3>
             <p>Knusprig gebraten, wie bei Oma – mit selbstgemachtem Apfelmus.</p>
             <span class="price">9,50 €</span>
           </article>
 
         </div>
+        <p class="section-link"><a href="speisekarte.html" class="button button-outline">Ganze Speisekarte</a></p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container band-inner">
+        <div>
+          <h2>Mittagstisch, Di – Fr</h2>
+          <p>Jeden Tag ein anderes Tagesgericht mit Suppe oder Dessert, 11:30 – 14:30 Uhr, für 11,90 €.</p>
+        </div>
+        <a href="tel:+492421123456" class="button button-light">Platz sichern</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>Feiern im Lindenhof</h2>
+          <p>
+            Geburtstag, Kommunion, Hochzeit oder Trauerkaffee: In unserem
+            Saal feiern Sie mit bis zu 60 Gästen. Wir stellen das Menü
+            mit Ihnen zusammen und kümmern uns um den Rest.
+          </p>
+          <a href="feiern.html" class="button">Feiern &amp; Gesellschaften</a>
+        </div>
+        <figure class="photo">Saal mit gedeckter Tafel<img src="img/feiern.jpg" alt="Saal mit gedeckter Tafel" onerror="this.remove()"></figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Ein Gutschein vom Lindenhof</h2>
+        <p style="max-width: 60ch;">
+          Das Geschenk, über das sich jeder freut: Gutscheine gibt es in
+          jedem Wert direkt bei uns im Gasthaus oder telefonisch bestellt
+          mit Versand per Post.
+        </p>
+        <a href="tel:+492421123456" class="button button-outline">Gutschein bestellen</a>
       </div>
     </section>
 
@@ -79,9 +128,11 @@
           <p>
             Lindenstraße 12<br>
             52349 Düren<br>
-            Tel. 02421 123456
+            Tel. <a href="tel:+492421123456">02421 123456</a><br>
+            Eigener Parkplatz am Haus
           </p>
-          <a href="kontakt.html" class="button button-outline">Tisch reservieren</a>
+          <a href="tel:+492421123456" class="button">Anrufen</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Lindenstra%C3%9Fe+12+52349+D%C3%BCren" class="button button-outline" target="_blank" rel="noopener">Route planen</a>
         </div>
       </div>
     </section>
@@ -90,9 +141,16 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren</p>
+      <p>© 2026 Gasthaus Lindenhof · Lindenstraße 12, 52349 Düren · <a href="tel:+492421123456" style="color:inherit">02421 123456</a></p>
+      <p class="footer-links"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></p>
     </div>
   </footer>
+
+  <!-- Feste Leiste unten, nur auf dem Handy sichtbar -->
+  <div class="call-bar">
+    <a class="call" href="tel:+492421123456">Jetzt anrufen &amp; reservieren</a>
+    <a class="route" href="https://www.google.com/maps/search/?api=1&amp;query=Lindenstra%C3%9Fe+12+52349+D%C3%BCren" target="_blank" rel="noopener">Route</a>
+  </div>
 
 </body>
 </html>
